@@ -17,3 +17,6 @@ Thumbs.db
 *.security-backup
 
 *-backup
+
+*-backup
+/padangbooking-code/
